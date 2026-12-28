@@ -1,0 +1,16 @@
+# OS / download metadata
+.DS_Store
+*:Zone.Identifier
+
+# Build outputs
+*.o
+bin/
+/lab1/sim
+/lab1/basesim
+
+# Too large for GitHub (100 MB limit)
+/lab3/high-mem-intensity.trace
+
+# Python / editor
+__pycache__/
+.vscode/

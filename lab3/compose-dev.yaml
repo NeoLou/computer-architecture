@@ -1,0 +1,10 @@
+services:
+  app:
+    entrypoint:
+    - sleep
+    - infinity
+    image: richardluo831/ramulator2
+    init: true
+    working_dir: /home/dev
+    volumes:
+    - .:/home/dev
